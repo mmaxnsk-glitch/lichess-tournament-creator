@@ -28,7 +28,7 @@ jobs:
           TWINK_TOKEN: ${{ secrets.TWINK_TOKEN }}
         run: python tournament_creator.py
 
-      - name: Keep Workflow Alive
-        uses: gautamkrishnar/keepalive-workflow@v2
-        with:
-          commit_message: "Automated keep-alive commit [skip ci]"
+      #- name: Keep Workflow Alive
+       # uses: gautamkrishnar/keepalive-workflow@v2
+       # with:
+          #commit_message: "Automated keep-alive commit [skip ci]"
