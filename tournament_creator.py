@@ -1,7 +1,7 @@
 import os
 import requests
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone # Добавлен timezone
 
 # Токен берется из переменных окружения GitHub Actions
 TOKEN = os.environ.get("TWINK_TOKEN")
@@ -30,7 +30,8 @@ def create_tournaments():
         return
 
     headers = {"Authorization": f"Bearer {TOKEN}"}
-    now = datetime.utcnow()
+    # Исправлено на timezone.utc
+    now = datetime.now(timezone.utc) 
     start_time = now.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)
     
     created_tournaments = []
@@ -40,6 +41,8 @@ def create_tournaments():
         start_date_ms = int(scheduled_start.timestamp() * 1000)
         clock_time, clock_increment = map(int, clock.split("+"))
         
+        # 🔥 ИСПРАВЛЕННЫЙ PAYLOAD: 
+        # Используем плоскую структуру (dot notation) для условий и строки "true" для булевых значений
         payload = {
             "name": name,
             "clockTime": clock_time,
@@ -48,7 +51,8 @@ def create_tournaments():
             "startDate": start_date_ms,
             "variant": variant,
             "rated": "true",
-            "conditions.teamMember.teamId": TEAM_ID
+            "conditions.teamMember.teamId": TEAM_ID,
+            "conditions.bots": "true"
         }
         
         try:
