@@ -6,7 +6,7 @@ on:
   workflow_dispatch: # Для ручного запуска
 
 permissions:
-  contents: write # Нужно для работы keepalive
+  contents: write
 
 jobs:
   create_tournaments:
@@ -27,8 +27,3 @@ jobs:
         env:
           TWINK_TOKEN: ${{ secrets.TWINK_TOKEN }}
         run: python tournament_creator.py
-
-      - name: Keep Workflow Alive
-        uses: gautamkrishnar/keepalive-workflow@v2
-        with:
-          commit_message: "Automated keep-alive commit [skip ci]"
