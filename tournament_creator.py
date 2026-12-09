@@ -48,7 +48,7 @@ def create_tournaments():
             "startDate": start_date_ms,
             "variant": variant,
             "rated": "true",
-            "teamBattleByTeam": TEAM_ID
+            "conditions.teamMember": TEAM_ID
         }
         
         try:
