@@ -5,7 +5,7 @@ from datetime import datetime, timedelta
 
 # Токен берется из переменных окружения GitHub Actions
 TOKEN = os.environ.get("TWINK_TOKEN")
-TEAM_ID = "this-team-is-for-botss"
+TEAM_ID = "zipfile_chess_bot"
 BASE_URL = "https://lichess.org/api"
 
 # Конфигурация: (Название, Контроль, Вариант)
