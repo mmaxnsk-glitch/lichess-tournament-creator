@@ -11,16 +11,16 @@ BASE_URL = "https://lichess.org/api"
 # Конфигурация: (Название, Контроль, Вариант)
 TOURNAMENTS_CONFIG = [
     ("Bullet 1+0 PvP", "1+0", "standard"),
-    ("Blitz 5+0 PvP", "5+0", "standard"),
-    ("Rapid 10+0 PvP", "10+0", "standard"),
-    ("Bullet 1+0 PvP", "1+0", "standard"),
-    ("Blitz 5+0 PvP", "5+0", "standard"),
-    ("Rapid 10+0 PvP", "10+0", "standard"),
     ("Antichess PvP", "5+0", "antichess"),
+    ("Blitz 5+0 PvP", "5+0", "standard"),
     ("Atomic PvP", "5+0", "atomic"),
+    ("Rapid 10+0 PvP", "10+0", "standard"),
     ("Crazyhouse PvP", "5+0", "crazyhouse"),
+    ("Bullet 1+0 PvP", "1+0", "standard"),
     ("Horde PvP", "5+0", "horde"),
+    ("Blitz 5+0 PvP", "5+0", "standard"),
     ("King of the Hill PvP", "5+0", "kingOfTheHill"),
+    ("Rapid 10+0 PvP", "10+0", "standard"),
     ("Racing Kings PvP", "5+0", "racingKings"),
 ]
 
