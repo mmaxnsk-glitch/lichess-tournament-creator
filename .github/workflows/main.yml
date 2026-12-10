@@ -2,7 +2,7 @@ name: Create Lichess Tournaments
 
 on:
   schedule:
-    - cron: '5 0 * * *' # Каждый день в 00:05 UTC
+    - cron: '0 * * * *' # Проверка каждый час
   workflow_dispatch: # Для ручного запуска
 
 permissions:
