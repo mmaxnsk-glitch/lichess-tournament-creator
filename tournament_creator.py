@@ -5,21 +5,21 @@ import json
 from datetime import datetime, timedelta, timezone
 
 TOKEN = os.environ.get("TWINK_TOKEN")
-TEAM_ID = "zipfile_chess_bot"
+TEAM_ID = "this-team-is-for-botss"
 BASE_URL = "https://lichess.org/api"
 
 TOURNAMENTS_CONFIG = [
-    ("Bullet 1+0 PvP", "1+0", "standard"),
-    ("Blitz 5+0 PvP", "5+0", "standard"),
-    ("Rapid 10+0 PvP", "10+0", "standard"),
-    ("Bullet 1+0 PvP", "1+0", "standard"),
-    ("Blitz 5+0 PvP", "5+0", "standard"),
-    ("Rapid 10+0 PvP", "10+0", "standard"),
+    ("Classic 30+0 PvP", "30+0", "standard"),
     ("Antichess PvP", "5+0", "antichess"),
+    ("Blitz 5+0 PvP", "5+0", "standard"),
     ("Atomic PvP", "5+0", "atomic"),
+    ("Rapid 10+0 PvP", "10+0", "standard"),
     ("Crazyhouse PvP", "5+0", "crazyhouse"),
+    ("Classic 30+0 PvP", "30+0", "standard"),
     ("Horde PvP", "5+0", "horde"),
+    ("Blitz 5+0 PvP", "5+0", "standard"),
     ("King of the Hill PvP", "5+0", "kingOfTheHill"),
+    ("Rapid 10+0 PvP", "10+0", "standard"),
     ("Racing Kings PvP", "5+0", "racingKings"),
 ]
 
