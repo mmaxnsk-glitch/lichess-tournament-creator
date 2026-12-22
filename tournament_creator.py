@@ -64,7 +64,7 @@ def create_tournaments():
     success_count = 0
 
     for i, (name, clock, variant) in enumerate(TOURNAMENTS_CONFIG):
-        scheduled_start = start_time + timedelta(hours=2 * i)
+        scheduled_start = start_time + timedelta(hours=3 * i)
         start_date_ms = int(scheduled_start.timestamp() * 1000)
         clock_time, clock_increment = map(int, clock.split("+"))
         
