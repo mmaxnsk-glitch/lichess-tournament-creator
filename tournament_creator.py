@@ -5,22 +5,21 @@ import json
 from datetime import datetime, timedelta, timezone
 
 TOKEN = os.environ.get("TWINK_TOKEN")
-TEAM_ID = "this-team-is-for-botss"
+TEAM_ID = "mrcoachbot-club-play-learn-get-roasted"
 BASE_URL = "https://lichess.org/api"
 
 TOURNAMENTS_CONFIG = [
-    ("Classic 30+0 PvP", "30+0", "standard"),
-    ("Antichess PvP", "5+0", "antichess"),
+    ("Bullet 1+0 PvP", "1+0", "standard"),
+    ("Antichess 5+0 PvP", "5+0", "antichess"),
     ("Blitz 5+0 PvP", "5+0", "standard"),
-    ("Atomic PvP", "5+0", "atomic"),
+    ("Atomic 5+0 PvP", "5+0", "atomic"),
     ("Rapid 10+0 PvP", "10+0", "standard"),
-    ("Crazyhouse PvP", "5+0", "crazyhouse"),
-    ("Classic 30+0 PvP", "30+0", "standard"),
-    ("Horde PvP", "5+0", "horde"),
-    ("Blitz 5+0 PvP", "5+0", "standard"),
-    ("King of the Hill PvP", "5+0", "kingOfTheHill"),
-    ("Rapid 10+0 PvP", "10+0", "standard"),
-    ("Racing Kings PvP", "5+0", "racingKings"),
+    ("Crazyhouse 5+0 PvP", "5+0", "crazyhouse"),
+    ("Bullet 2+1 PvP", "2+1", "standard"),
+    ("Horde 5+0 PvP", "5+0", "horde"),
+    ("Blitz 3+0 PvP", "3+0", "standard"),
+    ("King of the Hill 5+0 PvP", "5+0", "kingOfTheHill"),
+    ("Rapid 15+10 PvP", "15+10", "standard"),
 ]
 
 def check_existing_tournaments(headers):
@@ -73,7 +72,7 @@ def create_tournaments():
             "name": name,
             "clockTime": clock_time,
             "clockIncrement": clock_increment,
-            "minutes": 120,
+            "minutes": 150,
             "startDate": start_date_ms,
             "variant": variant,
             "rated": "true",
